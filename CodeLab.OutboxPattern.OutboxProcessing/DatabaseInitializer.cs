@@ -31,10 +31,10 @@ internal sealed class DatabaseInitializer(
 
     private async Task EnsureDatabaseExists()
     {
-        string connectionString = configuration.GetConnectionString("Database")!;
+        string connectionString = configuration.GetConnectionString("OutboxDb")!;
         var builder = new NpgsqlConnectionStringBuilder(connectionString);
         string? databaseName = builder.Database;
-        builder.Database = "postgres"; // Connect to the default 'postgres' database
+        //builder.Database = "outbox-db"; // Connect to the default 'postgres' database named 'outbox-db'
 
         using var connection = new NpgsqlConnection(builder.ToString());
         await connection.OpenAsync();
