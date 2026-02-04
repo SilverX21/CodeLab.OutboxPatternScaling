@@ -7,7 +7,9 @@ namespace CodeLab.OutboxPattern.OutboxProcessing.Outbox;
 
 internal sealed class OutboxProcessor(NpgsqlDataSource dataSource, IPublishEndpoint publishEndpoint)
 {
-    private const int BatchSize = 10;
+    //the first thing we can do to optimize the performance is to up the batch size
+    //this will enable more messages per batch to be consumed
+    private const int BatchSize = 1000;
 
     public async Task<int> Execute(CancellationToken cancellationToken = default)
     {

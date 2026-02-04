@@ -2,7 +2,7 @@
 
 internal class OutboxBackgroundService(
     IServiceScopeFactory serviceScopeFactory,
-    ILogger<OutboxBackgroundService> logger) : BackgroundService
+    ILogger<OutboxBackgroundServiceV1> logger) : BackgroundService
 {
     private const int OutboxProcessorFrequency = 5; //here the processor will run every 5 seconds
 
