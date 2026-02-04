@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk.Worker">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UserSecretsId>dotnet-CodeLab.OutboxPattern.OutboxProcessing-e9e7f5c2-bbec-4dc4-82a8-edfcb9e14940</UserSecretsId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Aspire.Npgsql" Version="13.1.0" />
+    <PackageReference Include="Aspire.RabbitMQ.Client" Version="13.1.0" />
+    <PackageReference Include="Aspire.Seq" Version="13.1.0" />
+    <PackageReference Include="Dapper" Version="2.1.66" />
+    <PackageReference Include="MassTransit.RabbitMQ" Version="9.0.0" />
+    <PackageReference Include="Microsoft.Extensions.Hosting" Version="10.0.2" />
+    <PackageReference Include="Npgsql" Version="10.0.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\CodeLab.OutboxPattern.Contracts\CodeLab.OutboxPattern.Contracts.csproj" />
+    <ProjectReference Include="..\CodeLab.OutboxPattern.ServiceDefaults\CodeLab.OutboxPattern.ServiceDefaults.csproj" />
+  </ItemGroup>
+</Project>

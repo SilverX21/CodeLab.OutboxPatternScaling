@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".editorconfig" />
+    <File Path="README.md" />
+  </Folder>
+  <Project Path="CodeLab.OutboxPattern.AppHost/CodeLab.OutboxPattern.AppHost.csproj" />
+  <Project Path="CodeLab.OutboxPattern.Contracts/CodeLab.OutboxPattern.Contracts.csproj" />
+  <Project Path="CodeLab.OutboxPattern.OutboxProcessing/CodeLab.OutboxPattern.OutboxProcessing.csproj" />
+  <Project Path="CodeLab.OutboxPattern.ServiceDefaults/CodeLab.OutboxPattern.ServiceDefaults.csproj" />
+</Solution>
